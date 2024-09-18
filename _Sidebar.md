@@ -1,5 +1,6 @@
 ### Introduction
 * [Getting Started](getting-started)
+* [[Configuration | configuration]]
 
 ***
 
@@ -10,7 +11,6 @@
 ***
 
 ### Documentation
-* [[Configuration | Configuration]]
 * [[FAQ | FAQ]]
 * [[License | License]]
 
