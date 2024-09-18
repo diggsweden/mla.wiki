@@ -14,4 +14,3 @@
 * [[FAQ | FAQ]]
 * [[License | License]]
 
-***
