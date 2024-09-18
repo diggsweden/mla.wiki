@@ -1,4 +1,4 @@
-<img src="https://github.com/diggsweden/mla/raw/main/assets/icon.png" alt="MLA" width="200"/> 
+<img src="https://github.com/diggsweden/mla/raw/main/assets/icon_banner.png" alt="MLA"/> 
 
 1. [What Is MLA?](https://github.com/diggsweden/mla/wiki#what-is-mla)
 1. [What Is MLA For?](https://github.com/diggsweden/mla/wiki#what-is-mla-for)
