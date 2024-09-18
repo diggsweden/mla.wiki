@@ -1,7 +1,7 @@
 <img src="https://github.com/diggsweden/mla/raw/main/assets/icon.png" alt="MLA" width="200"/> 
 
 1. [What Is MLA?](https://github.com/diggsweden/mla/wiki#what-is-mla)
-1. [What Is MLA For?](https://github.com/diggsweden/mla/wiki#purpose)
+1. [What Is MLA For?](https://github.com/diggsweden/mla/wiki#what-is-mla-for)
 1. [What Problem Does MLA Solve?](https://github.com/diggsweden/mla/wiki#problem)
 1. [What Design Principles Underlie MLA?](https://github.com/diggsweden/mla/wiki#principles)
 1. [How Does MLA Accomplish Its Goals?](https://github.com/diggsweden/mla/wiki#how)
