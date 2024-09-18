@@ -1,6 +1,6 @@
 ### Introduction
 * [Getting Started](getting-started)
-* [[Configuration | configuration]]
+* [Configuration](configuration)
 
 ***
 
