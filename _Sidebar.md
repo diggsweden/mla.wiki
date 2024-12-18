@@ -3,6 +3,7 @@
 * [Getting Started](getting-started)
 * [How it Works](how-it-works)
 * [Configuration](configuration)
+* [Integration](integration)
 * [Plugins](plugins)
 
 ***
