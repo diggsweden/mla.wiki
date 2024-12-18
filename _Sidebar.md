@@ -1,5 +1,5 @@
 ### Introduction
-* [Home]()
+* [Home](Home)
 * [Getting Started](getting-started)
 * [Configuration](configuration)
 
