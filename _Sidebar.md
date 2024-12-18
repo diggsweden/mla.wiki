@@ -1,11 +1,13 @@
 ### Introduction
 * [Home](Home)
 * [Getting Started](getting-started)
+* [How it Works](how-it-works)
 * [Configuration](configuration)
+* [Plugins](plugins)
 
 ***
 
-### Running MLA
+### Development
 * [Packages](prebuilt-packages)
 * [Compiling](building-from-source)
 
