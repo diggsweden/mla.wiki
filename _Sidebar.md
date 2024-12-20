@@ -1,6 +1,7 @@
 ### Introduction
 * [Home](Home)
 * [Getting Started](getting-started)
+* [Project](project)
 * [How it Works](how-it-works)
 * [Configuration](configuration)
 * [Integration](integration)
